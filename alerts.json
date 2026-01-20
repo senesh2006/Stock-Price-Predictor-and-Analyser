@@ -1,0 +1,8 @@
+[
+    {
+        "symbol": "AAPL",
+        "target_price": 5000,
+        "condition": "above",
+        "triggered": false
+    }
+]
